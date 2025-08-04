@@ -1,0 +1,104 @@
+{
+  "cars": [
+    {
+      "id": 1,
+      "name": "Tesla Model 3",
+      "type": "electric",
+      "price": "15/km",
+      "image": "tesla.png"
+    },
+    {
+      "id": 2,
+      "name": "Nissan Leaf",
+      "type": "electric",
+      "price": "12/km",
+      "image": "nissan.png"
+    },
+    {
+      "id": 3,
+      "name": "Toyota Corolla",
+      "type": "petrol",
+      "price": "10/km",
+      "image": "toyota.png"
+    },
+    {
+      "id": 4,
+      "name": "Hyundai i20",
+      "type": "diesel",
+      "price": "11/km",
+      "image": "hyndai-petrol.png"
+    },
+
+    {
+      "id": 5,
+      "name": "BMW i-3",
+      "type": "petrol",
+      "price": "10/km",
+      "image": "BMWi3.png"
+    },
+
+    {
+      "id": 6,
+      "name": "Honda City",
+      "type": "petrol",
+      "price": "10/km",
+      "image": "honda-city.png"
+    },
+
+    {
+      "id": 7,
+      "name": "Toyota Corolla",
+      "type": "petrol",
+      "price": "10/km",
+      "image": "toyota.png"
+    },
+
+    {
+      "id": 8,
+      "name": "Hyundai",
+      "type": "electric",
+      "price": "10/km",
+      "image": "hyundai.png"
+    },
+
+    {
+      "id": 9,
+      "name": "Toyota Corolla",
+      "type": "petrol",
+      "price": "10/km",
+      "image": "toyota.png"
+    },
+
+    {
+      "id": 10,
+      "name": "Nexon",
+      "type": "electric",
+      "price": "10/km",
+      "image": "nexon.png"
+    },
+
+    {
+      "id": 11,
+      "name": "Scorpio",
+      "type": "petrol",
+      "price": "10/km",
+      "image": "scorpio.png"
+    },
+
+    {
+      "id": 12,
+      "name": "seltos",
+      "type": "diesel",
+      "price": "10/km",
+      "image": "seltos.png"
+    },
+
+    {
+      "id": 13,
+      "name": "Swift",
+      "type": "diesel",
+      "price": "10/km",
+      "image": "swift.png"
+    }
+  ]
+}
